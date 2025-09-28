@@ -1,0 +1,52 @@
+brand,model,year,engine_size,horsepower,fuel_type,transmission,mileage,price
+Toyota,Camry,2020,2.5,203,Gasoline,Automatic,15000,25000
+Honda,Civic,2019,1.5,174,Gasoline,Manual,22000,18000
+BMW,X3,2021,2.0,248,Gasoline,Automatic,8000,42000
+Ford,F-150,2018,3.5,375,Gasoline,Automatic,45000,28000
+Chevrolet,Malibu,2019,1.5,160,Gasoline,CVT,18000,20000
+Nissan,Altima,2020,2.5,188,Gasoline,CVT,12000,22000
+Hyundai,Elantra,2021,2.0,147,Gasoline,CVT,8000,19000
+Volkswagen,Jetta,2019,1.4,147,Gasoline,Automatic,25000,17000
+Mazda,CX-5,2020,2.5,187,Gasoline,Automatic,20000,26000
+Subaru,Outback,2021,2.5,182,Gasoline,CVT,15000,28000
+Audi,A4,2020,2.0,248,Gasoline,Automatic,18000,35000
+Mercedes-Benz,C-Class,2019,2.0,255,Gasoline,Automatic,22000,38000
+Lexus,ES,2021,2.5,203,Gasoline,Automatic,10000,40000
+Acura,TLX,2020,2.0,272,Gasoline,Automatic,16000,32000
+Infiniti,Q50,2019,3.0,300,Gasoline,Automatic,24000,30000
+Cadillac,XT5,2020,2.0,237,Gasoline,Automatic,19000,35000
+Lincoln,MKZ,2018,2.0,245,Gasoline,Automatic,28000,25000
+Volvo,XC60,2021,2.0,250,Gasoline,Automatic,12000,45000
+Jaguar,XE,2020,2.0,247,Gasoline,Automatic,15000,38000
+Land Rover,Discovery Sport,2019,2.0,246,Gasoline,Automatic,20000,40000
+Porsche,Macan,2021,2.0,248,Gasoline,Automatic,8000,52000
+Tesla,Model 3,2020,0.0,283,Electric,Automatic,25000,35000
+Tesla,Model S,2021,0.0,412,Electric,Automatic,15000,75000
+BMW,i3,2019,0.0,170,Electric,Automatic,18000,25000
+Nissan,Leaf,2020,0.0,147,Electric,Automatic,22000,20000
+Chevrolet,Bolt EV,2021,0.0,200,Electric,Automatic,12000,25000
+Toyota,Prius,2020,1.8,121,Hybrid,CVT,30000,22000
+Honda,Insight,2019,1.5,151,Hybrid,CVT,35000,20000
+Toyota,Camry Hybrid,2021,2.5,208,Hybrid,CVT,15000,28000
+Honda,Accord Hybrid,2020,2.0,212,Hybrid,CVT,20000,30000
+Lexus,RX Hybrid,2021,3.5,308,Hybrid,CVT,12000,48000
+Ford,Escape Hybrid,2020,2.5,191,Hybrid,CVT,18000,26000
+Toyota,RAV4 Hybrid,2021,2.5,219,Hybrid,CVT,14000,32000
+Honda,CR-V Hybrid,2020,2.0,212,Hybrid,CVT,22000,28000
+Hyundai,Ioniq Hybrid,2019,1.6,139,Hybrid,CVT,25000,18000
+Kia,Niro Hybrid,2021,1.6,139,Hybrid,CVT,16000,22000
+Toyota,Highlander Hybrid,2020,3.5,243,Hybrid,CVT,18000,38000
+Lexus,NX Hybrid,2021,2.5,194,Hybrid,CVT,10000,42000
+BMW,330e,2020,2.0,248,Hybrid,Automatic,15000,40000
+Mercedes-Benz,GLE Hybrid,2021,3.0,362,Hybrid,Automatic,8000,65000
+Ford,Mustang,2019,5.0,460,Gasoline,Manual,15000,35000
+Chevrolet,Camaro,2020,6.2,455,Gasoline,Manual,12000,40000
+Dodge,Challenger,2021,6.4,485,Gasoline,Automatic,8000,45000
+Jeep,Wrangler,2020,3.6,285,Gasoline,Manual,20000,32000
+Ford,Explorer,2019,3.5,290,Gasoline,Automatic,35000,28000
+Chevrolet,Tahoe,2021,5.3,355,Gasoline,Automatic,15000,52000
+GMC,Sierra,2020,5.3,355,Gasoline,Automatic,25000,38000
+Ram,1500,2019,5.7,395,Gasoline,Automatic,30000,35000
+Toyota,Tacoma,2021,3.5,278,Gasoline,Manual,10000,35000
+Honda,Ridgeline,2020,3.5,280,Gasoline,Automatic,18000,36000
+Nissan,Titan,2019,5.6,390,Gasoline,Automatic,28000,32000
